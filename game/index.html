@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Canyon Courier — ring runs and night deliveries</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game-canvas" width="1280" height="720" aria-label="Lantern Canyon Courier flight game"></canvas>
+  <div id="touch-controls" aria-hidden="true">
+    <button data-key="ArrowLeft" type="button">◀ bank</button>
+    <button data-key="ArrowUp" type="button">▲ climb</button>
+    <button data-key="ArrowDown" type="button">▼ dive</button>
+    <button data-key="ArrowRight" type="button">bank ▶</button>
+    <button data-key="Space" type="button">drop / boost</button>
+  </div>
+  <p id="fallback">Lantern Canyon Courier needs JavaScript and a keyboard or mouse to fly.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
